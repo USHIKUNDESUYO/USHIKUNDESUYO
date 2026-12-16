@@ -6,7 +6,7 @@ CPA & Tax Accountant based in Tokyo. I build autonomous AI agents for real-world
 
 - 株式会社インベーダーズ 創業者・取締役 CFO / Founder, Director & CFO, INVADERS Inc.
 - メタワークス会計事務所・コンサルティング 代表
-- 一般社団法人RULEMAKERS DAO 監事
+- NPO法人 RULEMAKERS DAO 創設メンバー・監事 / Founding Member & Statutory Auditor, RULEMAKERS DAO (NPO)
 - 公認会計士登録番号 **42168**（[日本公認会計士協会の公認会計士等検索システム](https://registry.jicpa.or.jp/cpa_search/ms_search?reg_code=42168&search=1)で照会できます）
 
 ## 🖋 右筆 / Yuhitsu

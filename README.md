@@ -4,6 +4,7 @@
 
 CPA & Tax Accountant based in Tokyo. I build autonomous AI agents for real-world industries — bringing the discipline of financial audit into the age of AI.
 
+- 株式会社アランドル（設立準備中） 代表取締役 / Representative Director, Arandur Inc. (in formation)
 - 株式会社インベーダーズ 創業者・取締役 CFO / Founder, Director & CFO, INVADERS Inc.
 - メタワークス会計事務所・コンサルティング 代表
 - NPO法人 RULEMAKERS DAO 創設メンバー・監事 / Founding Member & Statutory Auditor, RULEMAKERS DAO (NPO)
@@ -21,20 +22,19 @@ An AI audit-support tool for auditors. It drafts audit working papers from accou
 
 ## 無料で試せる会計ツール
 
-やりたい作業の行から、入手先と使い方を選んでください。6製品の用途と、起動に必要な環境をまとめました。
+やりたい作業の行から、入手先と使い方を選んでください。5製品の用途と、起動に必要な環境をまとめました。
 
 架空データで照合や利益と現金の計算を試すには、[会計AI検証室](https://www.invaders.co.jp/lab/hoshino-cpa-lab/)を開いてください。入力条件・処理結果・出典も確認できます。自分の資料を扱う製品は、下の表から選べます。
 
 | やりたい作業 | ツール | 必要な環境 | 入手先・使い方 |
 |---|---|---|---|
 | 帳簿と請求の対応を確認し、判断を保存する | [月次照合](https://github.com/USHIKUNDESUYO/monthly-reconcile) | ChromeまたはEdge | [入手先](https://github.com/USHIKUNDESUYO/monthly-reconcile/releases/tag/v0.1.0-preview.20261014-guides.1)・[使い方](https://github.com/USHIKUNDESUYO/monthly-reconcile/blob/main/GUIDE.md) |
-| 監査調書の下書き・開示チェック・CSV照合・OCRを使う | [YUHITSU全機能無料版](https://github.com/USHIKUNDESUYO/yuhitsu-free) | Windows 10/11の64ビットPC | [入手先](https://github.com/USHIKUNDESUYO/yuhitsu-free/releases/tag/v0.1.9-free.20261014)・[使い方](https://invaders.co.jp/yuhitsu/guide/) |
 | 仕訳データを一次スクリーニングする | [shiwake-mcp](https://github.com/USHIKUNDESUYO/shiwake-mcp) | Node.js 20以上。AIツールから使う場合はMCP接続 | [入手先](https://www.npmjs.com/package/shiwake-mcp/v/0.3.1)・[使い方](https://github.com/USHIKUNDESUYO/shiwake-mcp/blob/ee39b6c51c50e4b5ff68ea09a10645db315c5310/README.md) |
 | 架空データで支払利息の差を確かめる | [監査利息デモ](https://github.com/USHIKUNDESUYO/audit-interest-demo) | Python 3.10以上（標準ライブラリ） | [入手先](https://github.com/USHIKUNDESUYO/audit-interest-demo/releases/tag/v0.1.1-preview.20261013-input.1)・[使い方](https://github.com/USHIKUNDESUYO/audit-interest-demo/blob/v0.1.1-preview.20261013-input.1/README.md) |
 | 見本の取引を分類し、仕訳を確認・保存する | [Jev会計の無料プレビュー](https://github.com/USHIKUNDESUYO/jev-kaikei-free) | Python 3.10以上とブラウザー。まずモックで試す | [入手先](https://github.com/USHIKUNDESUYO/jev-kaikei-free/releases/tag/v0.1.0-preview.20261015-csv-direction.1)・[使い方](https://github.com/USHIKUNDESUYO/jev-kaikei-free/blob/v0.1.0-preview.20261015-csv-direction.1/README.md) |
 | 保存済みの評価JSONを集計する | [証憑研究版の評価JSON集計ツール](https://github.com/USHIKUNDESUYO/shohyo-metrics-source) | Python 3.10以上（標準ライブラリ） | [入手先](https://github.com/USHIKUNDESUYO/shohyo-metrics-source/releases/tag/v0.1.4-source-preview.20261026)・[使い方](https://github.com/USHIKUNDESUYO/shohyo-metrics-source/blob/v0.1.4-source-preview.20261026/README.md) |
 
-月次照合・shiwake-mcp・監査利息デモ・Jev会計・証憑研究版の集計ツールはMITライセンスです。同梱の著作権表示と許諾文を残して、利用・改変・再配布できます。YUHITSU全機能無料版は個人・法人の業務で無料利用できますが、本体の改変・販売・再配布はこの配布版の[利用条件](https://github.com/USHIKUNDESUYO/yuhitsu-free/blob/bf63b64ed3c218ab14002c71f93bf781bd36d226/LICENSE.txt)では許諾されていません。第三者のソフトウェアには、それぞれのライセンスが適用されます。
+月次照合・shiwake-mcp・監査利息デモ・Jev会計・証憑研究版の集計ツールはMITライセンスです。同梱の著作権表示と許諾文を残して、利用・改変・再配布できます。第三者のソフトウェアには、それぞれのライセンスが適用されます。
 
 shiwake-mcpは、AIツールから呼び出すための接続方式MCPに対応します。監査利息デモは教材、証憑研究版の集計ツールは研究用です。Jev会計のモックでは外部APIを使いません。ライブAPIを使う場合は、別途契約と費用の確認が必要です。各製品の案内で、出力の範囲と利用者が確認する箇所を確かめてください。
 

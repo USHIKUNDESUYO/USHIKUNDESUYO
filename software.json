@@ -3,7 +3,7 @@
   "@type": "ItemList",
   "@id": "https://github.com/USHIKUNDESUYO/USHIKUNDESUYO/blob/main/software.json",
   "name": "星野宇潮の無料会計ツール",
-  "numberOfItems": 6,
+  "numberOfItems": 5,
   "itemListOrder": "https://schema.org/ItemListUnordered",
   "itemListElement": [
     {
@@ -38,30 +38,6 @@
       "@type": "ListItem",
       "position": 2,
       "item": {
-        "@type": "SoftwareApplication",
-        "name": "YUHITSU 全機能無料版",
-        "url": "https://github.com/USHIKUNDESUYO/yuhitsu-free",
-        "description": "監査調書の下書き、開示チェック、CSV照合、OCRを利用できます。個人・法人の業務で無料で使えるWindows向け配布版です。本体の改変・販売・再配布は、利用条件では許諾されていません。",
-        "creator": {
-          "@type": "Person",
-          "name": "星野宇潮",
-          "url": "https://invaders.co.jp/members/hoshino-ushio.html"
-        },
-        "isAccessibleForFree": true,
-        "softwareVersion": "v0.1.10-free.20261026",
-        "license": "https://github.com/USHIKUNDESUYO/yuhitsu-free/blob/bf63b64ed3c218ab14002c71f93bf781bd36d226/LICENSE.txt",
-        "operatingSystem": "Windows 10/11 x64",
-        "softwareHelp": {
-          "@type": "CreativeWork",
-          "url": "https://invaders.co.jp/yuhitsu/guide/"
-        },
-        "downloadUrl": "https://github.com/USHIKUNDESUYO/yuhitsu-free/releases/download/v0.1.10-free.20261026/YUHITSU-free-windows-x64-v0.1.10-free.20261026.zip"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
         "@type": [
           "SoftwareApplication",
           "SoftwareSourceCode"
@@ -88,7 +64,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 4,
+      "position": 3,
       "item": {
         "@type": [
           "SoftwareApplication",
@@ -117,7 +93,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 5,
+      "position": 4,
       "item": {
         "@type": [
           "SoftwareApplication",
@@ -146,7 +122,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 6,
+      "position": 5,
       "item": {
         "@type": [
           "SoftwareApplication",

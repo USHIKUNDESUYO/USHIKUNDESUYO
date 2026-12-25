@@ -1,8 +1,8 @@
 # 星野宇潮 / Ushio Hoshino
 
-公認会計士・税理士。自律型AIエージェントを現実の産業に社会実装しています。
+公認会計士・税理士／自律型AIエージェント開発者。自律型AIエージェントを現実の産業に社会実装しています。
 
-CPA & Tax Accountant based in Tokyo. I build autonomous AI agents for real-world industries — bringing the discipline of financial audit into the age of AI.
+Certified Public Accountant & Tax Accountant (Japan) / Autonomous AI Agent Developer based in Tokyo. I build autonomous AI agents for real-world industries — bringing the discipline of financial audit into the age of AI.
 
 - 株式会社アランドル（設立準備中） 代表取締役 / Representative Director, Arandur Inc. (in formation)
 - 株式会社インベーダーズ 創業者・取締役 CFO / Founder, Director & CFO, INVADERS Inc.
@@ -48,12 +48,22 @@ An AI deployment gate where agents never approve — they only return refutation
 
 → [USHIKUNDESUYO/sekisho](https://github.com/USHIKUNDESUYO/sekisho)（Findy DevOps × AI Agent Hackathon 2026 応募作品）
 
+## 📘 著書 / Book
+
+**『Discordで人が動く技術 ── 100人入って1人しか動かない場を、自走する場に変える』**（星野宇潮・由宇霧 著／スペースデータ出版／2026年12月28日発売／ISBN 978-4-911919-03-3）
+
+→ 特設ページ: https://invaders.co.jp/books/discord/ ／ Amazon著者ページ: https://www.amazon.co.jp/stores/author/B0HW4DSJNY
+
 ## Links
 
 - プロフィール（正本） / Profile: https://invaders.co.jp/members/hoshino-ushio.html
 - English profile: https://invaders.co.jp/en/members/hoshino-ushio.html
 - メタワークス会計事務所・コンサルティング: https://metaworksgroup.jp/u-hoshino
 - 株式会社インベーダーズ: https://invaders.co.jp/
+- 株式会社Yoriyoi: https://yoriyoi-inc.co.jp/members/ushio-hoshino/
+- Amazon著者ページ / Amazon Author Page: https://www.amazon.co.jp/stores/author/B0HW4DSJNY
 - note: https://note.com/ushikun_desu
+- Zenn: https://zenn.dev/ushikundesu
+- npm: https://www.npmjs.com/~ushikun_desu
 - LinkedIn: https://www.linkedin.com/in/ushiohoshino/
 - Wikidata: [Q140668335](https://www.wikidata.org/wiki/Q140668335)

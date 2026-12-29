@@ -50,7 +50,7 @@ An AI deployment gate where agents never approve — they only return refutation
 
 ## 📘 著書 / Book
 
-**『Discordで人が動く技術 ── 100人入って1人しか動かない場を、自走する場に変える』**（星野宇潮・由宇霧 著／スペースデータ出版／2026年12月28日発売／ISBN 978-4-911919-03-3）
+**『Discordで人が動く技術 ── 100人入って1人しか動かない場を、自走する場に変える』**（星野宇潮・由宇霧 著／スペースデータ出版／2026年12月28日発売・販売中／ISBN 978-4-911919-03-3／Wikidata [Q143246801](https://www.wikidata.org/wiki/Q143246801)）
 
 → 特設ページ: https://invaders.co.jp/books/discord/ ／ Amazon著者ページ: https://www.amazon.co.jp/stores/author/B0HW4DSJNY
 
@@ -63,7 +63,8 @@ An AI deployment gate where agents never approve — they only return refutation
 - 株式会社Yoriyoi: https://yoriyoi-inc.co.jp/members/ushio-hoshino/
 - Amazon著者ページ / Amazon Author Page: https://www.amazon.co.jp/stores/author/B0HW4DSJNY
 - note: https://note.com/ushikun_desu
-- Zenn: https://zenn.dev/ushikundesu
+- Zenn: https://zenn.dev/ushikundesu ／ https://zenn.dev/ushikundesuyo
+- Speaker Deck: https://speakerdeck.com/ushiohoshino
 - npm: https://www.npmjs.com/~ushikun_desu
 - LinkedIn: https://www.linkedin.com/in/ushiohoshino/
-- Wikidata: [Q140668335](https://www.wikidata.org/wiki/Q140668335)
+- Wikidata: [Q140668335](https://www.wikidata.org/wiki/Q140668335)（人物） ／ [Q143246801](https://www.wikidata.org/wiki/Q143246801)（共著書）

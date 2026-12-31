@@ -7,6 +7,7 @@ Certified Public Accountant & Tax Accountant (Japan) / Autonomous AI Agent Devel
 - 株式会社アランドル（設立準備中） 代表取締役 / Representative Director, Arandur Inc. (in formation)
 - 株式会社インベーダーズ 創業者・取締役 CFO / Founder, Director & CFO, INVADERS Inc.
 - メタワークス会計事務所・コンサルティング 代表
+- AiHUB株式会社 監査役 / Statutory Auditor, AiHUB Inc.
 - NPO法人 RULEMAKERS DAO 創設メンバー・監事 / Founding Member & Statutory Auditor, RULEMAKERS DAO (NPO)
 - 公認会計士登録番号 **42168**（[日本公認会計士協会の公認会計士等検索システム](https://registry.jicpa.or.jp/cpa_search/ms_search?reg_code=42168&search=1)で照会できます）
 
@@ -61,6 +62,7 @@ An AI deployment gate where agents never approve — they only return refutation
 - メタワークス会計事務所・コンサルティング: https://metaworksgroup.jp/u-hoshino
 - 株式会社インベーダーズ: https://invaders.co.jp/
 - 株式会社Yoriyoi: https://yoriyoi-inc.co.jp/members/ushio-hoshino/
+- AiHUB株式会社（メンバー紹介）: https://aihub.co.jp/about
 - Amazon著者ページ / Amazon Author Page: https://www.amazon.co.jp/stores/author/B0HW4DSJNY
 - note: https://note.com/ushikun_desu
 - Zenn: https://zenn.dev/ushikundesu ／ https://zenn.dev/ushikundesuyo
